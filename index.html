@@ -40,11 +40,12 @@ body.hot #cur2{width:56px;height:56px;background:rgba(255,255,255,.12)}
 
 /* enter gate */
 #gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;cursor:pointer;background:#000;transition:opacity .9s,visibility .9s}
+#gate .gin{display:flex;flex-direction:column;align-items:center;text-align:center;margin:auto;padding:0 1rem}
 #gate.gone{opacity:0;visibility:hidden}
 #gate button{background:none;border:0;color:var(--bone);font:800 clamp(1.4rem,4vw,2.2rem) Syne,sans-serif;cursor:none;letter-spacing:.02em;padding:1.2rem 2rem;position:relative}
 #gate button::after{content:"";position:absolute;left:2rem;right:2rem;bottom:.9rem;height:2px;background:var(--uv);transform-origin:left;animation:pulse 2.2s ease-in-out infinite}
 @keyframes pulse{50%{transform:scaleX(.3)}}
-#gate small{display:block;margin-top:.8rem;text-align:center;color:var(--mute);font-size:.85rem}
+#gate small{display:block;margin-top:.8rem;text-align:center;max-width:90vw;color:var(--mute);font-size:.85rem}
 
 main{position:relative;z-index:5;max-width:1040px;margin:0 auto;padding:clamp(1.5rem,5vw,4rem) 1.25rem 4rem}
 .reveal{opacity:0;transition:opacity 1.2s}
@@ -158,7 +159,7 @@ footer{text-align:center;color:var(--mute);font-size:.85rem;margin-top:2.5rem}
 <div id="cur"></div><div id="cur2"></div>
 
 <div id="gate">
-  <div><button id="enter">Enter</button><small>Click anywhere · sound on for the full experience</small></div>
+  <div class="gin"><button id="enter">Enter</button><small>Click anywhere · sound on for the full experience</small></div>
 </div>
 
 <main>
